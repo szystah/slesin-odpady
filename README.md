@@ -1,4 +1,4 @@
-# Wywóz odpadów – gmina Ślesin 2026 (kod QR → kalendarz)
+# Wywóz odpadów – gmina Ślesin 2027 (kod QR → kalendarz)
 
 Statyczna strona (bez serwera i bez budowania). Użytkownik wybiera miejscowość i rodzaje odpadów,
 a strona pokazuje kod QR prowadzący do pliku `.ics` z terminami wywozu.

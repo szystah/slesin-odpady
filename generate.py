@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generuje pliki kalendarza (.ics) i data.js na podstawie harmonogramu
-wywozu odpadów komunalnych – miasto i gmina Ślesin, rok 2026.
+wywozu odpadów komunalnych – miasto i gmina Ślesin, rok 2027.
 
 Użycie:  python3 generate.py
 Wynik:   katalog ics/ (150 plików) oraz plik data.js
@@ -16,7 +16,7 @@ import json
 import os
 import shutil
 
-YEAR = 2026
+YEAR = 2027
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 TYPES = [
@@ -62,58 +62,61 @@ GROUPS = {
 # (H1: styczeń–czerwiec, H2: lipiec–grudzień)
 RAW = {
     "pon": {
-        "nies": ("5 12 19 26 2 9 16 23 2 9 16 23 30 7 13 20 27 4 11 18 25 1 8 15 22 29",
-                 "6 13 20 27 3 10 17 24 31 7 14 21 28 5 12 19 26 2 9 16 23 30 7 14 21 28"),
-        "popiol": ("12 26 9 23 9 23 7 20 18 15", "13 10 7 5 19 2 16 30 14"),
-        "papier": ("19 16 2 16 13 27 11 25 8 22", "6 20 3 17 31 14 12 26 9 7"),
-        "szklo": ("2 8", "14 7"),
-        "bio": ("12 26 9 23 9 23 7 20 4 18 1 15 29", "13 27 10 24 7 21 5 19 2 16 30 14"),
+        "nies": ("4 11 18 25 1 8 15 22 1 8 15 22 30 5 12 19 26 4 10 17 24 31 7 14 21 28",
+                 "5 12 19 26 2 9 16 23 30 6 13 20 27 4 11 18 25 2 8 15 22 29 6 13 20 27"),
+        "popiol": ("4 18 1 15 1 15 5 19 17 14", "12 9 6 4 18 8 22 6 20"),
+        "papier": ("11 8 8 22 12 26 10 24 7 21", "5 19 2 16 13 27 11 25 15 13"),
+        "szklo": ("8 10", "5 13 13"),
+        "bio": ("4 18 1 15 1 15 5 19 4 17 31 14 28", "12 26 9 23 6 20 4 18 8 22 6 20"),
     },
     "wto": {
-        "nies": ("7 13 20 27 3 10 17 24 3 10 17 24 31 7 14 21 28 5 12 19 26 2 9 16 23 30",
-                 "7 14 21 28 4 11 18 25 1 8 15 22 29 6 13 20 27 3 10 17 24 1 8 15 22 29"),
-        "popiol": ("13 27 10 24 10 24 7 21 19 16", "14 11 8 6 20 3 17 1 15"),
-        "papier": ("20 17 3 17 14 28 12 26 9 23", "7 21 4 18 1 15 13 27 10 8"),
-        "szklo": ("3 9", "15 8"),
-        "bio": ("13 27 10 24 10 24 7 21 5 19 2 16 30", "14 28 11 25 8 22 6 20 3 17 1 15"),
+        "nies": ("5 12 19 26 2 9 16 23 2 9 16 23 30 6 13 20 27 4 11 18 25 1 8 15 22 29",
+                 "6 13 20 27 3 10 17 24 31 7 14 21 28 5 12 19 26 2 9 16 23 30 7 14 21 28"),
+        "popiol": ("5 19 2 16 2 16 6 20 18 15", "13 10 7 5 19 9 23 7 21"),
+        "papier": ("12 9 9 23 13 27 11 25 8 22", "6 20 3 17 14 28 12 26 16 14"),
+        "szklo": ("9 11", "6 14 14"),
+        "bio": ("5 19 2 16 2 16 6 20 4 18 1 15 29", "13 27 10 24 7 21 5 19 9 23 7 21"),
     },
     "sro": {
-        "nies": ("7 14 21 28 4 11 18 25 4 11 18 25 1 8 15 22 29 6 13 20 27 3 10 17 24",
-                 "1 8 15 22 29 5 12 19 26 2 9 16 23 30 7 14 21 28 4 10 18 25 2 9 16 23 30"),
-        "popiol": ("14 28 11 25 11 25 8 22 20 17", "15 12 9 7 21 4 18 2 16"),
-        "papier": ("21 18 4 18 15 29 13 27 10 24", "8 22 5 19 2 16 14 28 10 9"),
-        "szklo": ("4 10", "16 9"),
-        "bio": ("14 28 11 25 11 25 8 22 6 20 3 17", "1 15 29 12 26 9 23 7 21 4 18 2 16"),
+        "nies": ("5 13 20 27 3 10 17 24 3 10 17 24 31 7 14 21 28 5 12 19 26 2 9 16 23 30",
+                 "7 14 21 28 4 11 18 25 1 8 15 22 29 6 13 20 27 3 10 17 24 1 8 15 22 29"),
+        "popiol": ("5 20 3 17 3 17 7 21 19 16", "14 11 8 6 20 10 24 8 22"),
+        "papier": ("13 10 10 24 14 28 12 26 9 23", "7 21 4 18 15 29 13 27 17 15"),
+        "szklo": ("10 12", "7 15 15"),
+        "bio": ("5 20 3 17 3 17 7 21 5 19 2 16 30", "14 28 11 25 8 22 6 20 10 24 8 22"),
     },
     "czw": {
-        "nies": ("2 8 15 22 29 5 12 19 26 5 12 19 26 2 9 16 23 30 7 14 21 28 5 11 18 25",
-                 "2 9 16 23 30 6 13 20 27 3 10 17 24 1 8 15 22 29 5 12 19 26 3 10 17 22 31"),
-        "popiol": ("15 29 12 26 12 26 9 23 21 18", "16 13 10 8 22 5 19 3 17"),
-        "papier": ("22 19 5 19 16 30 14 28 11 25", "9 23 6 20 3 17 15 29 12 10"),
-        "szklo": ("5 11", "17 10"),
-        "bio": ("15 29 12 26 12 26 9 23 7 21 5 18", "2 16 30 13 27 10 24 8 22 5 19 3 17"),
+        "nies": ("7 14 21 28 4 11 18 25 4 11 18 25 1 8 15 22 29 6 13 20 28 3 10 17 24",
+                 "1 8 15 22 29 5 12 19 26 2 9 16 23 30 7 14 21 28 4 12 18 25 2 9 16 23 30"),
+        "popiol": ("7 21 4 18 4 18 8 22 20 17", "15 12 9 7 21 12 25 9 23"),
+        "papier": ("14 11 11 25 15 29 13 28 10 24", "8 22 5 19 16 30 14 28 18 16"),
+        "szklo": ("11 13", "8 16 16"),
+        "bio": ("7 21 4 18 4 18 8 22 6 20 3 17", "1 15 29 12 26 9 23 7 21 12 25 9 23"),
     },
     "pia": {
-        "nies": ("2 9 16 23 30 6 13 20 27 6 13 20 27 3 10 17 24 30 8 15 22 29 5 12 19 26",
-                 "3 10 17 24 31 7 14 21 28 4 11 18 25 2 9 16 23 30 6 13 20 27 4 11 18 23"),
-        "popiol": ("16 30 13 27 13 27 10 24 22 19", "17 14 11 9 23 6 20 4 18"),
-        "papier": ("23 20 6 20 17 30 15 29 12 26", "10 24 7 21 4 18 16 30 13 11"),
-        "szklo": ("6 12", "18 11"),
-        "bio": ("16 30 13 27 13 27 10 24 8 22 5 19", "3 17 31 14 28 11 25 9 23 6 20 4 18"),
+        "nies": ("4 8 15 22 29 5 12 19 26 5 12 19 26 2 9 16 23 30 7 14 21 28 4 11 18 25",
+                 "2 9 16 23 30 6 13 20 27 3 10 17 24 1 8 15 22 29 5 12 19 26 3 10 17 23 31"),
+        "popiol": ("8 22 5 19 5 19 9 23 21 18", "16 13 10 8 22 12 26 10 23"),
+        "papier": ("15 12 12 26 16 30 14 28 11 25", "9 23 6 20 17 1 15 29 19 17"),
+        "szklo": ("12 14", "9 17 17"),
+        "bio": ("8 22 5 19 5 19 9 23 7 21 4 18", "2 16 30 13 27 10 24 8 22 12 26 10 23"),
     },
 }
 
-# Szkło jest odbierane raz na kwartał: marzec, czerwiec, wrzesień, grudzień
-GLASS_MONTHS = ((3, 6), (9, 12))
+# Szkło w 2027 r.: marzec, maj (I połowa) oraz lipiec, wrzesień, grudzień (II połowa)
+GLASS_MONTHS = ((3, 5), (7, 9, 12))
 
 # Znane przesunięcia przez święta (data, powód) – nie są błędami
 KNOWN_SHIFTS = {
-    "pon": {dt.date(2026, 4, 7): "Poniedziałek Wielkanocny"},
-    "wto": {dt.date(2026, 1, 7): "Trzech Króli"},
-    "sro": {dt.date(2026, 11, 10): "Święto Niepodległości (11.11)"},
-    "czw": {dt.date(2026, 1, 2): "Nowy Rok", dt.date(2026, 6, 5): "Boże Ciało",
-            dt.date(2026, 12, 22): "Wigilia (24.12)"},
-    "pia": {dt.date(2026, 4, 30): "Święto Pracy (1.05)", dt.date(2026, 12, 23): "Boże Narodzenie (25.12)"},
+    "pon": {dt.date(2027, 3, 30): "Poniedziałek Wielkanocny (29.03)",
+            dt.date(2027, 5, 4): "Święto Konstytucji 3 Maja",
+            dt.date(2027, 11, 2): "Wszystkich Świętych (1.11)"},
+    "wto": {},
+    "sro": {dt.date(2027, 1, 5): "Trzech Króli (6.01)"},
+    "czw": {dt.date(2027, 5, 28): "Boże Ciało (27.05)",
+            dt.date(2027, 11, 12): "Święto Niepodległości (11.11)"},
+    "pia": {dt.date(2027, 1, 4): "Nowy Rok (1.01)",
+            dt.date(2027, 12, 23): "Wigilia (24.12)"},
 }
 
 
@@ -122,7 +125,7 @@ def split_months(tokens, first_month):
     nums = [int(x) for x in tokens.split()]
     months, current = [], [nums[0]]
     for prev, cur in zip(nums, nums[1:]):
-        if cur < prev:
+        if cur <= prev:
             months.append(current)
             current = []
         current.append(cur)
@@ -140,6 +143,7 @@ def parse(group, type_id):
     if type_id == "szklo":
         dates = []
         for tokens, months in zip((h1, h2), GLASS_MONTHS):
+            assert len(tokens.split()) == len(months), (group, tokens, months)
             for d, m in zip(tokens.split(), months):
                 dates.append(dt.date(YEAR, m, int(d)))
         return dates
@@ -200,10 +204,10 @@ def build_ics(group, mask, all_dates):
         cal_name += ": " + ", ".join(t[3] for t in chosen)
     lines = [
         "BEGIN:VCALENDAR", "VERSION:2.0",
-        "PRODID:-//Harmonogram odpadow Slesin 2026//PL",
+        f"PRODID:-//Harmonogram odpadow Slesin {YEAR}//PL",
         "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
         f"X-WR-CALNAME:{esc(cal_name)}",
-        "X-WR-CALDESC:" + esc("Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjalny harmonogram urzędu."),
+        "X-WR-CALDESC:" + esc(f"Terminy wywozu odpadów komunalnych w {YEAR} r. Sprawdź oficjalny harmonogram urzędu."),
     ]
     for d in sorted(by_date):
         types_here = by_date[d]

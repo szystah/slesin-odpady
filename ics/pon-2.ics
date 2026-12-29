@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (poniedziałek): popiół i żużel
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:pon-20260112-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260112
-DTEND;VALUE=DATE:20260113
+UID:pon-20270104-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -23,10 +23,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260126-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260126
-DTEND;VALUE=DATE:20260127
+UID:pon-20270118-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -39,10 +39,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260209-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260209
-DTEND;VALUE=DATE:20260210
+UID:pon-20270201-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -55,10 +55,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260223-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260224
+UID:pon-20270215-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -71,10 +71,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260309-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260309
-DTEND;VALUE=DATE:20260310
+UID:pon-20270301-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -87,10 +87,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260323-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260323
-DTEND;VALUE=DATE:20260324
+UID:pon-20270315-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -103,27 +103,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260407-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
-SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
-DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
- e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
- ółnoc”\, Osiedle Krzyżka\n\nTermin przesunięty ze względu na świę
- to: Poniedziałek Wielkanocny.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260420-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260420
-DTEND;VALUE=DATE:20260421
+UID:pon-20270405-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -136,10 +119,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260518-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260519
+UID:pon-20270419-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -152,10 +135,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260615-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
+UID:pon-20270517-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -168,10 +151,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260713-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260713
-DTEND;VALUE=DATE:20260714
+UID:pon-20270614-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -184,10 +167,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260810-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
+UID:pon-20270712-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -200,10 +183,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260907-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260908
+UID:pon-20270809-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -216,10 +199,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261005-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
+UID:pon-20270906-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -232,10 +215,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261019-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
+UID:pon-20271004-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -248,10 +231,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261102-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
+UID:pon-20271018-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -264,10 +247,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261116-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
+UID:pon-20271108-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -280,10 +263,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261130-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+UID:pon-20271122-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
@@ -296,10 +279,26 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261214-po@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:pon-20271206-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
+ e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P
+ ółnoc”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271220-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
 DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Osiedl
  e Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „P

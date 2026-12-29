@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (poniedziałek): szkło\, bio
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:pon-20260112-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260112
-DTEND;VALUE=DATE:20260113
+UID:pon-20270104-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -23,10 +23,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260126-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260126
-DTEND;VALUE=DATE:20260127
+UID:pon-20270118-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -39,10 +39,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260209-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260209
-DTEND;VALUE=DATE:20260210
+UID:pon-20270201-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -55,10 +55,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260223-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260224
+UID:pon-20270215-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -71,10 +71,26 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260302-sz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260302
-DTEND;VALUE=DATE:20260303
+UID:pon-20270301-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270308-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
 SUMMARY:🗑️ Wywóz odpadów: szkło
 DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Osiedle Powstańców Wiel
  kopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle
@@ -87,10 +103,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260309-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260309
-DTEND;VALUE=DATE:20260310
+UID:pon-20270315-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -103,10 +119,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260323-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260323
-DTEND;VALUE=DATE:20260324
+UID:pon-20270405-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -119,15 +135,31 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260407-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
+UID:pon-20270419-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270504-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
  „Północ”\, Osiedle Krzyżka\n\nTermin przesunięty ze względu na ś
- więto: Poniedziałek Wielkanocny.
+ więto: Święto Konstytucji 3 Maja.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -136,74 +168,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260420-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260420
-DTEND;VALUE=DATE:20260421
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260504-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260518-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260519
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260601-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260608-sz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
+UID:pon-20270510-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
 SUMMARY:🗑️ Wywóz odpadów: szkło
 DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Osiedle Powstańców Wiel
  kopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle
@@ -216,10 +184,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260615-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
+UID:pon-20270517-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -232,10 +200,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260629-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260629
-DTEND;VALUE=DATE:20260630
+UID:pon-20270531-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -248,10 +216,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260713-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260713
-DTEND;VALUE=DATE:20260714
+UID:pon-20270614-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -264,10 +232,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260727-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260727
-DTEND;VALUE=DATE:20260728
+UID:pon-20270628-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -280,58 +248,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260810-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260824-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260824
-DTEND;VALUE=DATE:20260825
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260907-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260908
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260914-sz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260915
+UID:pon-20270705-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
 SUMMARY:🗑️ Wywóz odpadów: szkło
 DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Osiedle Powstańców Wiel
  kopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle
@@ -344,10 +264,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260921-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20260922
+UID:pon-20270712-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -360,10 +280,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261005-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
+UID:pon-20270726-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -376,10 +296,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261019-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
+UID:pon-20270809-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -392,10 +312,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261102-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
+UID:pon-20270823-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -408,10 +328,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261116-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
+UID:pon-20270906-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
@@ -424,26 +344,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261130-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
- edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
- „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261207-sz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:pon-20270913-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
 SUMMARY:🗑️ Wywóz odpadów: szkło
 DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Osiedle Powstańców Wiel
  kopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle
@@ -456,10 +360,122 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261214-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:pon-20270920-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271004-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271018-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271108-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271122-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271206-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271213-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Osiedle Powstańców Wiel
+ kopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle
+  Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271220-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
  edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 

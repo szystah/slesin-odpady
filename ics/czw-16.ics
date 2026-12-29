@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (czwartek): bio
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:czw-20260115-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260115
-DTEND;VALUE=DATE:20260116
+UID:czw-20270107-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -24,10 +24,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260129-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260129
-DTEND;VALUE=DATE:20260130
+UID:czw-20270121-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -41,10 +41,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260212-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260212
-DTEND;VALUE=DATE:20260213
+UID:czw-20270204-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -58,10 +58,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260226-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260226
-DTEND;VALUE=DATE:20260227
+UID:czw-20270218-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -75,10 +75,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260312-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260312
-DTEND;VALUE=DATE:20260313
+UID:czw-20270304-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -92,10 +92,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260326-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260326
-DTEND;VALUE=DATE:20260327
+UID:czw-20270318-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -109,10 +109,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260409-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260409
-DTEND;VALUE=DATE:20260410
+UID:czw-20270408-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -126,10 +126,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260423-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260423
-DTEND;VALUE=DATE:20260424
+UID:czw-20270422-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -143,10 +143,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260507-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260507
-DTEND;VALUE=DATE:20260508
+UID:czw-20270506-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -160,10 +160,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260521-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260521
-DTEND;VALUE=DATE:20260522
+UID:czw-20270520-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -177,28 +177,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260605-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260605
-DTEND;VALUE=DATE:20260606
-SUMMARY:🗑️ Wywóz odpadów: bio
-DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
- heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
- wiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\,
-  Smolarnia\, Trajbudy\n\nTermin przesunięty ze względu na święto: Boż
- e Ciało.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czw-20260618-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260618
-DTEND;VALUE=DATE:20260619
+UID:czw-20270603-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -212,10 +194,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260702-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260702
-DTEND;VALUE=DATE:20260703
+UID:czw-20270617-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -229,10 +211,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260716-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260716
-DTEND;VALUE=DATE:20260717
+UID:czw-20270701-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -246,10 +228,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260730-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260730
-DTEND;VALUE=DATE:20260731
+UID:czw-20270715-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -263,10 +245,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260813-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260813
-DTEND;VALUE=DATE:20260814
+UID:czw-20270729-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -280,10 +262,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260827-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
+UID:czw-20270812-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -297,10 +279,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260910-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260910
-DTEND;VALUE=DATE:20260911
+UID:czw-20270826-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -314,10 +296,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260924-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
+UID:czw-20270909-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -331,10 +313,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261008-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
+UID:czw-20270923-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -348,10 +330,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261022-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
+UID:czw-20271007-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -365,10 +347,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261105-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
+UID:czw-20271021-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -382,10 +364,28 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261119-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+UID:czw-20271112-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
+ heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
+ wiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\,
+  Smolarnia\, Trajbudy\n\nTermin przesunięty ze względu na święto: Świ
+ ęto Niepodległości (11.11).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271125-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -399,10 +399,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261203-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+UID:czw-20271209-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół
@@ -416,10 +416,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261217-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+UID:czw-20271223-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Lic
  heń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Pół

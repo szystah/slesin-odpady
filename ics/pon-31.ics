@@ -1,32 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (poniedziałek)
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:pon-20260105-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260105
-DTEND;VALUE=DATE:20260106
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
- cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
- \, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260112-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260112
-DTEND;VALUE=DATE:20260113
+UID:pon-20270104-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -40,10 +24,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260119-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260119
-DTEND;VALUE=DATE:20260120
+UID:pon-20270111-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -57,10 +41,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260126-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260126
-DTEND;VALUE=DATE:20260127
+UID:pon-20270118-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -74,10 +58,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260202-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260202
-DTEND;VALUE=DATE:20260203
+UID:pon-20270125-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
@@ -90,10 +74,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260209-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260209
-DTEND;VALUE=DATE:20260210
+UID:pon-20270201-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -107,10 +91,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260216-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260216
-DTEND;VALUE=DATE:20260217
+UID:pon-20270208-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -124,10 +108,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260223-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260224
+UID:pon-20270215-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -141,10 +125,43 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260302-nipasz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260302
-DTEND;VALUE=DATE:20260303
+UID:pon-20270222-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
+ \, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270301-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270308-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Osiedle Pows
@@ -158,10 +175,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260309-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260309
-DTEND;VALUE=DATE:20260310
+UID:pon-20270315-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -175,10 +192,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260316-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260316
-DTEND;VALUE=DATE:20260317
+UID:pon-20270322-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -192,31 +209,15 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260323-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260323
-DTEND;VALUE=DATE:20260324
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260330-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260330
-DTEND;VALUE=DATE:20260331
+UID:pon-20270330-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
- \, Osiedle „Północ”\, Osiedle Krzyżka
+ \, Osiedle „Północ”\, Osiedle Krzyżka\n\nTermin przesunięty ze wzg
+ lędu na święto: Poniedziałek Wielkanocny (29.03).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -225,45 +226,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260407-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka\n\nTermin przesuni
- ęty ze względu na święto: Poniedziałek Wielkanocny.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260413-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260413
-DTEND;VALUE=DATE:20260414
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260420-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260420
-DTEND;VALUE=DATE:20260421
+UID:pon-20270405-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -277,10 +243,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260427-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260427
-DTEND;VALUE=DATE:20260428
+UID:pon-20270412-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -294,44 +260,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260504-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
- adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
- Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osi
- edle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260511-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260511
-DTEND;VALUE=DATE:20260512
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260518-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260519
+UID:pon-20270419-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -345,10 +277,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260525-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
+UID:pon-20270426-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -362,15 +294,16 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260601-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
+UID:pon-20270504-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
  adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
  Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osi
- edle Krzyżka
+ edle Krzyżka\n\nTermin przesunięty ze względu na święto: Święto Kon
+ stytucji 3 Maja.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -379,10 +312,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260608-nipasz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
+UID:pon-20270510-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Osiedle Pows
@@ -396,10 +329,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260615-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
+UID:pon-20270517-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -413,10 +346,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260622-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260622
-DTEND;VALUE=DATE:20260623
+UID:pon-20270524-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -430,10 +363,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260629-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260629
-DTEND;VALUE=DATE:20260630
+UID:pon-20270531-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
  adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
@@ -447,10 +380,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260706-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260706
-DTEND;VALUE=DATE:20260707
+UID:pon-20270607-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -464,10 +397,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260713-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260713
-DTEND;VALUE=DATE:20260714
+UID:pon-20270614-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -481,10 +414,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260720-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
+UID:pon-20270621-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
@@ -498,10 +431,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260727-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260727
-DTEND;VALUE=DATE:20260728
+UID:pon-20270628-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
  adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
@@ -515,112 +448,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260803-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260810-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260817-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260817
-DTEND;VALUE=DATE:20260818
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260824-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260824
-DTEND;VALUE=DATE:20260825
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
- adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
- Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osi
- edle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260831-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260907-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260908
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20260914-nipasz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260915
+UID:pon-20270705-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Osiedle Pows
@@ -634,10 +465,44 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260921-nibi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20260922
+UID:pon-20270712-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270719-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270726-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
  adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
@@ -651,10 +516,78 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20260928-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
+UID:pon-20270802-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270809-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270816-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270823-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
+ Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osi
+ edle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270830-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
@@ -667,10 +600,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261005-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
+UID:pon-20270906-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -684,145 +617,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261012-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261019-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261026-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261102-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261109-nipa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
- wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
- ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
- a
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261116-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261123-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
- cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
- \, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261130-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
- ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
- )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
-  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pon-20261207-nipasz@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:pon-20270913-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
  wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Osiedle Pows
@@ -836,10 +634,44 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261214-nipobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:pon-20270920-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Osiedle Powstańców 
+ Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osi
+ edle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270927-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271004-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
  ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
@@ -853,10 +685,129 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261221-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:pon-20271011-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271018-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271025-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271102-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
+ \, Osiedle „Północ”\, Osiedle Krzyżka\n\nTermin przesunięty ze wzg
+ lędu na święto: Wszystkich Świętych (1.11).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271108-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271115-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Osiedle Powstańców Wielkopolski
+ ch\, Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżk
+ a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271122-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271129-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”
@@ -869,10 +820,61 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pon-20261228-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+UID:pon-20271206-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271213-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Osiedle Pows
+ tańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271220-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare
+  Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271227-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”

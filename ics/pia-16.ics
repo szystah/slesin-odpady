@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (piątek): bio
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:pia-20260116-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260116
-DTEND;VALUE=DATE:20260117
+UID:pia-20270108-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -26,10 +26,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260130-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260130
-DTEND;VALUE=DATE:20260131
+UID:pia-20270122-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -45,10 +45,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260213-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260213
-DTEND;VALUE=DATE:20260214
+UID:pia-20270205-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -64,10 +64,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260227-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260227
-DTEND;VALUE=DATE:20260228
+UID:pia-20270219-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -83,10 +83,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260313-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260313
-DTEND;VALUE=DATE:20260314
+UID:pia-20270305-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -102,10 +102,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260327-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260327
-DTEND;VALUE=DATE:20260328
+UID:pia-20270319-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -121,10 +121,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260410-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260410
-DTEND;VALUE=DATE:20260411
+UID:pia-20270409-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -140,10 +140,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260424-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260424
-DTEND;VALUE=DATE:20260425
+UID:pia-20270423-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -159,10 +159,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260508-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260508
-DTEND;VALUE=DATE:20260509
+UID:pia-20270507-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -178,10 +178,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260522-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260522
-DTEND;VALUE=DATE:20260523
+UID:pia-20270521-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -197,10 +197,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260605-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260605
-DTEND;VALUE=DATE:20260606
+UID:pia-20270604-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -216,10 +216,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260619-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
+UID:pia-20270618-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -235,10 +235,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260703-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260703
-DTEND;VALUE=DATE:20260704
+UID:pia-20270702-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -254,10 +254,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260717-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20260718
+UID:pia-20270716-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -273,10 +273,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260731-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260731
-DTEND;VALUE=DATE:20260801
+UID:pia-20270730-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -292,10 +292,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260814-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260814
-DTEND;VALUE=DATE:20260815
+UID:pia-20270813-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -311,10 +311,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260828-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
+UID:pia-20270827-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -330,10 +330,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260911-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
+UID:pia-20270910-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -349,10 +349,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20260925-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
+UID:pia-20270924-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -368,10 +368,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261009-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
+UID:pia-20271008-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -387,10 +387,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261023-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
+UID:pia-20271022-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -406,10 +406,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261106-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
+UID:pia-20271112-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -425,10 +425,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261120-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+UID:pia-20271126-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -444,10 +444,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261204-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:pia-20271210-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
@@ -463,17 +463,18 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pia-20261218-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:pia-20271223-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Gł
  ębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstows
  ki\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ign
  acewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\,
   Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczów
- ka\, Bylew\, Bylew Parcele
+ ka\, Bylew\, Bylew Parcele\n\nTermin przesunięty ze względu na święto:
+  Wigilia (24.12).
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

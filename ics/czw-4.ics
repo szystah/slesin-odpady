@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (czwartek): papier i plastik
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:czw-20260122-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260122
-DTEND;VALUE=DATE:20260123
+UID:czw-20270114-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -24,10 +24,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260219-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
+UID:czw-20270211-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -41,10 +41,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260305-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260306
+UID:czw-20270311-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -58,10 +58,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260319-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260319
-DTEND;VALUE=DATE:20260320
+UID:czw-20270325-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -75,10 +75,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260416-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260416
-DTEND;VALUE=DATE:20260417
+UID:czw-20270415-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -92,10 +92,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260430-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260430
-DTEND;VALUE=DATE:20260501
+UID:czw-20270429-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -109,10 +109,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260514-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260514
-DTEND;VALUE=DATE:20260515
+UID:czw-20270513-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -126,10 +126,28 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260528-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260528
-DTEND;VALUE=DATE:20260529
+UID:czw-20270528-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy\n\nTermin przesunięty ze względu na święto: Boże Ciało (27
+ .05).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270610-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -143,10 +161,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260611-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260611
-DTEND;VALUE=DATE:20260612
+UID:czw-20270624-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -160,10 +178,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260625-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
+UID:czw-20270708-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -177,10 +195,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260709-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260710
+UID:czw-20270722-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -194,10 +212,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260723-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260723
-DTEND;VALUE=DATE:20260724
+UID:czw-20270805-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -211,10 +229,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260806-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260807
+UID:czw-20270819-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -228,10 +246,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260820-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260821
+UID:czw-20270916-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -245,10 +263,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260903-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260904
+UID:czw-20270930-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -262,10 +280,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20260917-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
+UID:czw-20271014-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -279,10 +297,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261015-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
+UID:czw-20271028-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -296,10 +314,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261029-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
+UID:czw-20271118-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
@@ -313,27 +331,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:czw-20261112-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:🗑️ Wywóz odpadów: papier i plastik
-DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
-  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
- \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
-  Trajbudy
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czw-20261210-pa@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+UID:czw-20271216-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:🗑️ Wywóz odpadów: papier i plastik
 DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
   Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary

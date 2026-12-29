@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (wtorek): bio
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:wto-20260113-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260113
-DTEND;VALUE=DATE:20260114
+UID:wto-20270105-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -24,10 +24,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260127-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260127
-DTEND;VALUE=DATE:20260128
+UID:wto-20270119-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -41,10 +41,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260210-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260210
-DTEND;VALUE=DATE:20260211
+UID:wto-20270202-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -58,10 +58,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260224-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260224
-DTEND;VALUE=DATE:20260225
+UID:wto-20270216-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -75,10 +75,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260310-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260311
+UID:wto-20270302-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -92,10 +92,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260324-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260324
-DTEND;VALUE=DATE:20260325
+UID:wto-20270316-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -109,10 +109,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260407-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
+UID:wto-20270406-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -126,10 +126,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260421-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260421
-DTEND;VALUE=DATE:20260422
+UID:wto-20270420-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -143,10 +143,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260505-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260505
-DTEND;VALUE=DATE:20260506
+UID:wto-20270504-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -160,10 +160,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260519-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260519
-DTEND;VALUE=DATE:20260520
+UID:wto-20270518-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -177,10 +177,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260602-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260602
-DTEND;VALUE=DATE:20260603
+UID:wto-20270601-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -194,10 +194,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260616-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
+UID:wto-20270615-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -211,10 +211,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260630-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
+UID:wto-20270629-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -228,10 +228,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260714-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260714
-DTEND;VALUE=DATE:20260715
+UID:wto-20270713-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -245,10 +245,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260728-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260728
-DTEND;VALUE=DATE:20260729
+UID:wto-20270727-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -262,10 +262,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260811-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
+UID:wto-20270810-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -279,10 +279,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260825-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
+UID:wto-20270824-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -296,10 +296,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260908-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
+UID:wto-20270907-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -313,10 +313,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260922-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
+UID:wto-20270921-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -330,10 +330,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261006-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
+UID:wto-20271005-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -347,10 +347,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261020-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
+UID:wto-20271019-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -364,10 +364,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261103-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
+UID:wto-20271109-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -381,10 +381,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261117-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+UID:wto-20271123-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -398,10 +398,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261201-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+UID:wto-20271207-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa
@@ -415,10 +415,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261215-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:wto-20271221-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Hon
  oratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa

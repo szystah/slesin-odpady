@@ -1,16 +1,36 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (środa): popiół i żużel\, bio
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:sro-20260114-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260114
-DTEND;VALUE=DATE:20260115
+UID:sro-20270105-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
+ ż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ścian
+ y\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole
+  B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynówek\,
+  Ostrowy\, Stanisławowo\, Żółwieniec\n\nTermin przesunięty ze względ
+ u na święto: Trzech Króli (6.01).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270120-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -26,10 +46,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260128-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260128
-DTEND;VALUE=DATE:20260129
+UID:sro-20270203-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -45,10 +65,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260211-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260211
-DTEND;VALUE=DATE:20260212
+UID:sro-20270217-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -64,10 +84,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260225-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260225
-DTEND;VALUE=DATE:20260226
+UID:sro-20270303-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -83,10 +103,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260311-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260311
-DTEND;VALUE=DATE:20260312
+UID:sro-20270317-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -102,10 +122,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260325-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260325
-DTEND;VALUE=DATE:20260326
+UID:sro-20270407-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -121,10 +141,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260408-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260408
-DTEND;VALUE=DATE:20260409
+UID:sro-20270421-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -140,29 +160,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260422-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260422
-DTEND;VALUE=DATE:20260423
-SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
-DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
- koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
- ż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ścian
- y\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole
-  B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynówek\,
-  Ostrowy\, Stanisławowo\, Żółwieniec
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sro-20260506-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260506
-DTEND;VALUE=DATE:20260507
+UID:sro-20270505-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -177,10 +178,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260520-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260520
-DTEND;VALUE=DATE:20260521
+UID:sro-20270519-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -196,10 +197,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260603-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
+UID:sro-20270602-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -214,10 +215,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260617-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
+UID:sro-20270616-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -233,10 +234,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260701-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
+UID:sro-20270630-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -251,10 +252,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260715-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260715
-DTEND;VALUE=DATE:20260716
+UID:sro-20270714-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -270,10 +271,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260729-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260729
-DTEND;VALUE=DATE:20260730
+UID:sro-20270728-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -288,10 +289,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260812-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260812
-DTEND;VALUE=DATE:20260813
+UID:sro-20270811-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -307,10 +308,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260826-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260826
-DTEND;VALUE=DATE:20260827
+UID:sro-20270825-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -325,10 +326,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260909-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260909
-DTEND;VALUE=DATE:20260910
+UID:sro-20270908-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -344,10 +345,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20260923-bi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
+UID:sro-20270922-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
 SUMMARY:🗑️ Wywóz odpadów: bio
 DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Bis
  kupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Ki
@@ -362,10 +363,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261007-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
+UID:sro-20271006-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -381,10 +382,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261021-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
+UID:sro-20271020-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -400,10 +401,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261104-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
+UID:sro-20271110-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -419,10 +420,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261118-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+UID:sro-20271124-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -438,10 +439,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261202-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+UID:sro-20271208-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową
@@ -457,10 +458,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sro-20261216-pobi@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+UID:sro-20271222-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
 SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
 DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
  koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostrową

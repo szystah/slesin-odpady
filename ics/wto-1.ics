@@ -1,34 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Harmonogram odpadow Slesin 2026//PL
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Odpady – Ślesin (wtorek): niesegregowane
-X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2026 r. Sprawdź oficjal
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
  ny harmonogram urzędu.
 BEGIN:VEVENT
-UID:wto-20260107-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260107
-DTEND;VALUE=DATE:20260108
-SUMMARY:🗑️ Wywóz odpadów: niesegregowane
-DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
- cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
- ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
- óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo\n\nTermin przesuni
- ęty ze względu na święto: Trzech Króli.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wto-20260113-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260113
-DTEND;VALUE=DATE:20260114
+UID:wto-20270105-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -42,10 +24,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260120-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260120
-DTEND;VALUE=DATE:20260121
+UID:wto-20270112-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -59,10 +41,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260127-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260127
-DTEND;VALUE=DATE:20260128
+UID:wto-20270119-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -76,10 +58,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260203-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260204
+UID:wto-20270126-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -93,10 +75,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260210-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260210
-DTEND;VALUE=DATE:20260211
+UID:wto-20270202-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -110,10 +92,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260217-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260217
-DTEND;VALUE=DATE:20260218
+UID:wto-20270209-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -127,10 +109,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260224-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260224
-DTEND;VALUE=DATE:20260225
+UID:wto-20270216-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -144,10 +126,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260303-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260303
-DTEND;VALUE=DATE:20260304
+UID:wto-20270223-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -161,10 +143,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260310-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260311
+UID:wto-20270302-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -178,10 +160,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260317-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260317
-DTEND;VALUE=DATE:20260318
+UID:wto-20270309-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -195,10 +177,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260324-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260324
-DTEND;VALUE=DATE:20260325
+UID:wto-20270316-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -212,10 +194,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260331-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260331
-DTEND;VALUE=DATE:20260401
+UID:wto-20270323-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -229,10 +211,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260407-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
+UID:wto-20270330-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -246,10 +228,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260414-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260414
-DTEND;VALUE=DATE:20260415
+UID:wto-20270406-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -263,10 +245,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260421-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260421
-DTEND;VALUE=DATE:20260422
+UID:wto-20270413-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -280,10 +262,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260428-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260428
-DTEND;VALUE=DATE:20260429
+UID:wto-20270420-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -297,10 +279,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260505-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260505
-DTEND;VALUE=DATE:20260506
+UID:wto-20270427-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -314,10 +296,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260512-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260512
-DTEND;VALUE=DATE:20260513
+UID:wto-20270504-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -331,10 +313,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260519-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260519
-DTEND;VALUE=DATE:20260520
+UID:wto-20270511-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -348,10 +330,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260526-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260526
-DTEND;VALUE=DATE:20260527
+UID:wto-20270518-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -365,10 +347,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260602-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260602
-DTEND;VALUE=DATE:20260603
+UID:wto-20270525-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -382,10 +364,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260609-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260609
-DTEND;VALUE=DATE:20260610
+UID:wto-20270601-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -399,10 +381,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260616-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
+UID:wto-20270608-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -416,10 +398,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260623-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20260624
+UID:wto-20270615-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -433,10 +415,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260630-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
+UID:wto-20270622-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -450,10 +432,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260707-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260707
-DTEND;VALUE=DATE:20260708
+UID:wto-20270629-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -467,10 +449,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260714-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260714
-DTEND;VALUE=DATE:20260715
+UID:wto-20270706-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -484,10 +466,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260721-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260721
-DTEND;VALUE=DATE:20260722
+UID:wto-20270713-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -501,10 +483,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260728-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260728
-DTEND;VALUE=DATE:20260729
+UID:wto-20270720-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -518,10 +500,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260804-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260804
-DTEND;VALUE=DATE:20260805
+UID:wto-20270727-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -535,10 +517,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260811-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
+UID:wto-20270803-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -552,10 +534,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260818-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260818
-DTEND;VALUE=DATE:20260819
+UID:wto-20270810-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -569,10 +551,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260825-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
+UID:wto-20270817-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -586,10 +568,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260901-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
+UID:wto-20270824-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -603,10 +585,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260908-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
+UID:wto-20270831-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -620,10 +602,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260915-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260915
-DTEND;VALUE=DATE:20260916
+UID:wto-20270907-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -637,10 +619,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260922-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
+UID:wto-20270914-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -654,10 +636,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20260929-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
+UID:wto-20270921-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -671,10 +653,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261006-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
+UID:wto-20270928-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -688,10 +670,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261013-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
+UID:wto-20271005-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -705,10 +687,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261020-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
+UID:wto-20271012-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -722,10 +704,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261027-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
+UID:wto-20271019-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -739,10 +721,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261103-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
+UID:wto-20271026-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -756,10 +738,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261110-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
+UID:wto-20271102-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -773,10 +755,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261117-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+UID:wto-20271109-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -790,10 +772,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261124-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+UID:wto-20271116-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -807,10 +789,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261201-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+UID:wto-20271123-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -824,10 +806,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261208-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+UID:wto-20271130-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -841,10 +823,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261215-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:wto-20271207-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -858,10 +840,10 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261222-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+UID:wto-20271214-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
@@ -875,10 +857,27 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wto-20261229-ni@odpady-slesin-2026
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+UID:wto-20271221-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271228-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:🗑️ Wywóz odpadów: niesegregowane
 DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
  cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
