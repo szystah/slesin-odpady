@@ -198,11 +198,11 @@ details.group p { margin: 0.5rem 0 0; color: var(--forest-muted); font-size: 0.9
     return s.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; });
   }
   function icsUrl() {
-    return new URL("ics/" + state.g + "-" + state.mask + ".ics", location.href).href;
+    return new URL("ics/" + D.year + "/" + state.g + "-" + state.mask + ".ics", location.href).href;
   }
   // Adres z kodu QR: strona, która dodaje terminy jako osobny kalendarz
   function addUrl() {
-    return new URL("dodaj.html#" + state.g + "-" + state.mask, location.href).href;
+    return new URL("dodaj.html#" + D.year + "-" + state.g + "-" + state.mask, location.href).href;
   }
   function todayIso() {
     var d = new Date();

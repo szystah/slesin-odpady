@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (czwartek): szkło
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:czw-20270311-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Licheń Stary\, Julia\, K
+ ępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwi
+ osek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270513-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Licheń Stary\, Julia\, K
+ ępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwi
+ osek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270708-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Licheń Stary\, Julia\, K
+ ępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwi
+ osek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270916-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Licheń Stary\, Julia\, K
+ ępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwi
+ osek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271216-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Licheń Stary\, Julia\, K
+ ępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwi
+ osek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

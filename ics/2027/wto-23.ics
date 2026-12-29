@@ -1,0 +1,939 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (wtorek): niesegregowane\, popiół i 
+ żużel\, papier i plastik\, bio
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:wto-20270105-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270112-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270119-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270126-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270202-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270209-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270216-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270223-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270302-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270309-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270316-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270323-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270330-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270406-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270413-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270420-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270427-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270504-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270511-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270518-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270525-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270601-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270608-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270615-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270622-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270629-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270706-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270713-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270720-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270727-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270803-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270810-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270817-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270824-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270831-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270907-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270914-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270921-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Honoratka\, Władysł
+ awów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, G
+ oranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\,
+  Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270928-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271005-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271012-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271019-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271026-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271102-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271109-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271116-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271123-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271130-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271207-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271214-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Honoratka\, Władysławów\, Ręb
+ owo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Gor
+ aninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, F
+ lorentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271221-nipobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, popiół i żużel\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nPopió
+ ł i żużel z palenisk domowych\nBiodegradowalne (worki koloru brązowego
+ )\n\nMiejscowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, D
+ ąbrowa Duża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mi
+ korzyn\, Różnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271228-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Honoratka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Du
+ ża\, Dąbrowa Mała\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, R
+ óżnowo\, Biskupie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

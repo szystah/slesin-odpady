@@ -1,0 +1,350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (czwartek): papier i plastik
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:czw-20270114-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270211-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270311-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270325-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270415-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270429-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270513-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270528-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy\n\nTermin przesunięty ze względu na święto: Boże Ciało (27
+ .05).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270610-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270624-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270708-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270722-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270805-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270819-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270916-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270930-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271014-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271028-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271118-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271216-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Licheń Stary\,
+  Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary
+ \, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\,
+  Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

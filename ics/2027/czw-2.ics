@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (czwartek): popiół i żużel
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:czw-20270107-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270121-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270204-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270218-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270304-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270318-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270408-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270422-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270520-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270617-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270715-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270812-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270909-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271007-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271021-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271112-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy\n\nTermin przesunięty ze względu na święto: Świę
+ to Niepodległości (11.11).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271125-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271209-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271223-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Liche
+ ń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwi
+ osek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, S
+ molarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

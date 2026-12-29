@@ -1,0 +1,921 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (czwartek): niesegregowane\, papier i 
+ plastik\, bio
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:czw-20270107-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270114-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270121-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270128-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270204-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270211-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270218-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270225-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270304-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270311-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270318-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270325-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270401-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270408-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270415-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270422-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270429-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270506-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270513-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270520-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270528-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy\n\nTermi
+ n przesunięty ze względu na święto: Boże Ciało (27.05).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270603-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270610-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270617-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270624-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270701-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270708-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270715-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270722-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270729-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270805-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270812-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270819-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270826-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270902-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270909-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270916-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270923-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20270930-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271007-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271014-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271021-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271028-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271104-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271112-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy\n\nTermin przesunięty ze względu na święto: Święto Niepodległo
+ ści (11.11).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271118-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271125-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271202-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271209-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271216-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Licheń Stary\, Julia\, Kępa\, N
+ iedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Półwiosek Now
+ y\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271223-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Licheń Stary\, Julia
+ \, Kępa\, Niedźwiady Małe\, Niedźwiady Duże\, Półwiosek Stary\, Pó
+ łwiosek Nowy\, Wąsosze\, Wąsoskie Holendry\, Wygoda\, Smolarnia\, Trajb
+ udy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czw-20271230-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Licheń Stary\, Julia\, Kępa\, Niedźwiady Małe\, Niedźwiady 
+ Duże\, Półwiosek Stary\, Półwiosek Nowy\, Wąsosze\, Wąsoskie Holend
+ ry\, Wygoda\, Smolarnia\, Trajbudy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

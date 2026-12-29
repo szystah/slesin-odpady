@@ -1,0 +1,389 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (piątek): papier i plastik\, szkło
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:pia-20270115-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270212-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270312-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Głębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek
+  Lubstowski\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ł
+ ugi\, Ignacewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Le
+ śnictwo\, Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-L
+ eśniczówka\, Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270326-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270416-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270430-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270514-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Głębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek
+  Lubstowski\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ł
+ ugi\, Ignacewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Le
+ śnictwo\, Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-L
+ eśniczówka\, Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270528-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270611-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270625-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270709-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Głębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek
+  Lubstowski\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ł
+ ugi\, Ignacewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Le
+ śnictwo\, Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-L
+ eśniczówka\, Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270723-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270806-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270820-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270917-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Głębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek
+  Lubstowski\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ł
+ ugi\, Ignacewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Le
+ śnictwo\, Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-L
+ eśniczówka\, Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271001-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271015-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271029-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271119-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Głębockie Pie
+ rwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\
+ , Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogo
+ rzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice
+ \, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\,
+  Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271217-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Głębockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek
+  Lubstowski\, Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ł
+ ugi\, Ignacewo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Le
+ śnictwo\, Piotrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-L
+ eśniczówka\, Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

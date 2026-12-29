@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (środa): szkło
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:sro-20270310-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Biskupie\, Kolonia Sarnow
+ a\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Now
+ iny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Hel
+ enowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konst
+ antynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270512-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Biskupie\, Kolonia Sarnow
+ a\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Now
+ iny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Hel
+ enowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konst
+ antynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270707-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Biskupie\, Kolonia Sarnow
+ a\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Now
+ iny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Hel
+ enowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konst
+ antynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270915-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Biskupie\, Kolonia Sarnow
+ a\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Now
+ iny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Hel
+ enowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konst
+ antynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271215-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Biskupie\, Kolonia Sarnow
+ a\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Now
+ iny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Hel
+ enowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konst
+ antynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

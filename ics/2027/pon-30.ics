@@ -1,0 +1,731 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (poniedziałek): popiół i żużel\, 
+ papier i plastik\, szkło\, bio
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:pon-20270104-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270111-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270118-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270201-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270208-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270215-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270301-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270308-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, O
+ siedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270315-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270322-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270405-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270412-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270419-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270426-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270504-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka\n\nTermin przesunięty ze względu na ś
+ więto: Święto Konstytucji 3 Maja.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270510-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, O
+ siedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270517-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270524-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270531-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270607-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270614-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270621-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270628-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270705-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, O
+ siedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270712-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270719-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270726-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270802-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270809-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270816-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270823-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270906-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270913-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, O
+ siedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270920-bi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:🗑️ Wywóz odpadów: bio
+DESCRIPTION:Biodegradowalne (worki koloru brązowego)\n\nMiejscowości: Osi
+ edle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle 
+ „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20270927-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271004-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271011-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271018-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271025-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271108-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271115-pa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik
+DESCRIPTION:Segregowane: papier\, plastik\n\nMiejscowości: Osiedle Powsta
+ ńców Wielkopolskich\, Osiedle „Stare Miasto”\, Osiedle „Północ
+ ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271122-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271206-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271213-pasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:🗑️ Wywóz odpadów: papier i plastik\, szkło
+DESCRIPTION:Segregowane: papier\, plastik\nSegregowane: szkło\n\nMiejscowo
+ ści: Osiedle Powstańców Wielkopolskich\, Osiedle „Stare Miasto”\, O
+ siedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pon-20271220-pobi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel\, bio
+DESCRIPTION:Popiół i żużel z palenisk domowych\nBiodegradowalne (worki 
+ koloru brązowego)\n\nMiejscowości: Osiedle Powstańców Wielkopolskich\,
+  Osiedle „Stare Miasto”\, Osiedle „Północ”\, Osiedle Krzyżka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

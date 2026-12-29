@@ -1,0 +1,999 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (środa): niesegregowane\, papier i pl
+ astik\, szkło\, bio
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:sro-20270105-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec\n\nTermin przesun
+ ięty ze względu na święto: Trzech Króli (6.01).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270113-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270120-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270127-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270203-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270210-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270217-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270224-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270303-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270310-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Biskupie\, K
+ olonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, 
+ Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, 
+ Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstant
+ ynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270317-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270324-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270331-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270407-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270414-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270421-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270428-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270505-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270512-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Biskupie\, K
+ olonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, 
+ Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, 
+ Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstant
+ ynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270519-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270526-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270602-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270609-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270616-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270623-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270630-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270707-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Biskupie\, K
+ olonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, 
+ Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, 
+ Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstant
+ ynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270714-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270721-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270728-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270804-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270811-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270818-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270825-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270901-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270908-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270915-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Biskupie\, K
+ olonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, 
+ Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, 
+ Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstant
+ ynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270922-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20270929-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271006-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271013-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271020-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271027-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271103-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271110-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271117-nipa@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\n\nMiejscowości: Biskupie\, Kolonia Sarnowa\, Ostr
+ owąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ś
+ ciany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\, Helenowo\, 
+ Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, Konstantynów
+ ek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271124-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271201-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271208-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271215-nipasz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, papier i plastik\, szkło
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nSegrego
+ wane: papier\, plastik\nSegregowane: szkło\n\nMiejscowości: Biskupie\, K
+ olonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, 
+ Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, 
+ Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstant
+ ynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271222-nibi@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane\, bio
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\nBiodegr
+ adowalne (worki koloru brązowego)\n\nMiejscowości: Biskupie\, Kolonia Sa
+ rnowa\, Ostrowąż\, Giętkowo\, Ostrowąż-Kolonia\, Kijowiec\, Kijowskie
+  Nowiny\, Ściany\, Kijowiec-Szyszynek\, Szyszynek\, Marianowo\, Szyszyn\,
+  Helenowo\, Pole B\, Teodorowo\, Szyszyńskie Holendry\, Konstantynowo\, K
+ onstantynówek\, Ostrowy\, Stanisławowo\, Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sro-20271229-ni@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:🗑️ Wywóz odpadów: niesegregowane
+DESCRIPTION:Niesegregowane (pojemniki lub worki koloru czerwonego)\n\nMiejs
+ cowości: Biskupie\, Kolonia Sarnowa\, Ostrowąż\, Giętkowo\, Ostrowąż
+ -Kolonia\, Kijowiec\, Kijowskie Nowiny\, Ściany\, Kijowiec-Szyszynek\, Sz
+ yszynek\, Marianowo\, Szyszyn\, Helenowo\, Pole B\, Teodorowo\, Szyszyńsk
+ ie Holendry\, Konstantynowo\, Konstantynówek\, Ostrowy\, Stanisławowo\, 
+ Żółwieniec
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

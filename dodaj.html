@@ -48,7 +48,7 @@ li { margin-bottom:0.4rem; }
     <h2>Powiadomienie dzień wcześniej</h2>
     <p class="note">Kalendarz Google nie przejmuje przypomnień z pliku, więc ustaw je raz dla całego kalendarza:</p>
     <ol>
-      <li>Aplikacja Kalendarz → menu ☰ → <strong>Ustawienia</strong> → nazwa kalendarza „Odpady – Ślesin”.</li>
+      <li>Aplikacja Kalendarz → menu ☰ → <strong>Ustawienia</strong> → nazwa kalendarza „Odpady – Ślesin” z rokiem.</li>
       <li>Wejdź w <strong>Powiadomienia o wydarzeniach całodniowych</strong> → <strong>Dodaj powiadomienie</strong>.</li>
       <li>Wybierz <strong>1 dzień wcześniej, godz. 18:00</strong>.</li>
     </ol>
@@ -61,13 +61,15 @@ li { margin-bottom:0.4rem; }
 <script>
 (function () {
   var GROUPS = { pon: "poniedziałki", wto: "wtorki", sro: "środy", czw: "czwartki", pia: "piątki" };
-  var m = /^#(pon|wto|sro|czw|pia)-(\d+)$/.exec(location.hash);
-  var mask = m ? parseInt(m[2], 10) : 0;
+  // Adres: #2027-czw-31. Dawne kody bez roku (#czw-31) dotyczą roku 2027.
+  var m = /^#(?:(\d{4})-)?(pon|wto|sro|czw|pia)-(\d+)$/.exec(location.hash);
+  var year = m ? (m[1] || "2027") : "";
+  var mask = m ? parseInt(m[3], 10) : 0;
   if (!m || mask < 1 || mask > 31) { document.getElementById("err").hidden = false; return; }
 
-  var ics = new URL("ics/" + m[1] + "-" + m[2] + ".ics", location.href).href;
+  var ics = new URL("ics/" + year + "/" + m[2] + "-" + m[3] + ".ics", location.href).href;
   var webcal = ics.replace(/^https?:/, "webcal:");
-  document.getElementById("who").textContent = "Odbiór odpadów w " + GROUPS[m[1]] + ". Wybierz, gdzie dodać terminy.";
+  document.getElementById("who").textContent = "Odbiór odpadów w " + GROUPS[m[2]] + " w roku " + year + ". Wybierz, gdzie dodać terminy.";
   document.getElementById("google").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
   document.getElementById("apple").href = webcal;
   document.getElementById("file").href = ics;

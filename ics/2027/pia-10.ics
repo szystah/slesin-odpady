@@ -1,0 +1,466 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (piątek): popiół i żużel\, szkło
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:pia-20270108-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270122-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270205-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270219-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270305-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270312-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Głębockie Pierwsze\, G
+ łębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\, Różop
+ ole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogorzele\, S
+ molniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice\, Pogoń
+  Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\, Bylew Pa
+ rcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270319-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270409-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270423-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270514-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Głębockie Pierwsze\, G
+ łębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\, Różop
+ ole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogorzele\, S
+ molniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice\, Pogoń
+  Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\, Bylew Pa
+ rcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270521-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270618-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270709-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Głębockie Pierwsze\, G
+ łębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\, Różop
+ ole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogorzele\, S
+ molniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice\, Pogoń
+  Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\, Bylew Pa
+ rcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270716-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270813-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270910-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20270917-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Głębockie Pierwsze\, G
+ łębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\, Różop
+ ole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogorzele\, S
+ molniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice\, Pogoń
+  Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\, Bylew Pa
+ rcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271008-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271022-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271112-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271126-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271210-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271217-sz@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:🗑️ Wywóz odpadów: szkło
+DESCRIPTION:Segregowane: szkło\n\nMiejscowości: Głębockie Pierwsze\, G
+ łębockie Drugie\, Witalisów\, Półwiosek Lubstowski\, Tokary\, Różop
+ ole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignacewo\, Pogorzele\, S
+ molniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Piotrkowice\, Pogoń
+  Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\, Bylew\, Bylew Pa
+ rcele
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pia-20271223-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Głęb
+ ockie Pierwsze\, Głębockie Drugie\, Witalisów\, Półwiosek Lubstowski\
+ , Tokary\, Różopole\, Kolebki\, Kolebki-Frąsin\, Kolebki-Ługi\, Ignace
+ wo\, Pogorzele\, Smolniki\, Smolniki Polskie\, Wierzelin\, Leśnictwo\, Pi
+ otrkowice\, Pogoń Gosławicka\, Pogoń Lubstowska\, Pogoń-Leśniczówka\
+ , Bylew\, Bylew Parcele\n\nTermin przesunięty ze względu na święto: Wi
+ gilia (24.12).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

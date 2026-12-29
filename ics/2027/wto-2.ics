@@ -1,0 +1,332 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Harmonogram odpadow Slesin 2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odpady – Ślesin 2027 (wtorek): popiół i żużel
+X-WR-CALDESC:Terminy wywozu odpadów komunalnych w 2027 r. Sprawdź oficjal
+ ny harmonogram urzędu.
+BEGIN:VEVENT
+UID:wto-20270105-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270119-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270202-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270216-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270302-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270316-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270406-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270420-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270518-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270615-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270713-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270810-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20270907-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271005-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271019-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271109-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271123-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271207-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wto-20271221-po@odpady-slesin-2027
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:🗑️ Wywóz odpadów: popiół i żużel
+DESCRIPTION:Popiół i żużel z palenisk domowych\n\nMiejscowości: Honora
+ tka\, Władysławów\, Rębowo\, Lubomyśle\, Dąbrowa Duża\, Dąbrowa Ma
+ ła\, Biele\, Goranin\, Goraninek\, Lizawy\, Mikorzyn\, Różnowo\, Biskup
+ ie Sarnowskie\, Sarnowa\, Florentynowo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz odpadów – wystaw pojemniki
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

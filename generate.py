@@ -4,7 +4,7 @@ Generuje pliki kalendarza (.ics) i data.js na podstawie harmonogramu
 wywozu odpadów komunalnych – miasto i gmina Ślesin, rok 2027.
 
 Użycie:  python3 generate.py
-Wynik:   katalog ics/ (150 plików) oraz plik data.js
+Wynik:   katalog ics/<rok>/ (155 plików) oraz plik data.js
 
 Daty są przepisane z PDF-a dokładnie tak, jak w nim stoją (łącznie z
 terminami przesuniętymi przez święta). Każdy ciąg liczb to dni miesiąca
@@ -199,7 +199,7 @@ def build_ics(group, mask, all_dates):
 
     places = ", ".join(g["places"])
     day_name = DAYS_PL[g["weekday"]]
-    cal_name = f"Odpady – Ślesin ({day_name})"
+    cal_name = f"Odpady – Ślesin {YEAR} ({day_name})"
     if mask != FULL_MASK:
         cal_name += ": " + ", ".join(t[3] for t in chosen)
     lines = [
@@ -244,7 +244,13 @@ def main():
     problems = validate(all_dates)
     print("Niezgodności dnia tygodnia:", problems)
 
-    ics_dir = os.path.join(HERE, "ics")
+    # Każdy rok ma własny katalog ics/<rok>/, więc stare lata zostają nietknięte
+    ics_root = os.path.join(HERE, "ics")
+    os.makedirs(ics_root, exist_ok=True)
+    for old in os.listdir(ics_root):  # dawny układ bez roku w ścieżce
+        if old.endswith(".ics"):
+            os.remove(os.path.join(ics_root, old))
+    ics_dir = os.path.join(ics_root, str(YEAR))
     if os.path.isdir(ics_dir):
         shutil.rmtree(ics_dir)
     os.makedirs(ics_dir)
